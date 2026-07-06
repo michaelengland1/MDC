@@ -15,6 +15,7 @@ Use this repository to:
 ## Suggested structure
 
 - dashboards/ - individual dashboard projects
+- pbip-examples/ - reusable PBIP files and reference assets
 - templates/ - starter templates for new work
 - docs/ - standards, collaboration guidance, and extraction notes
 - assets/ - screenshots and supporting images

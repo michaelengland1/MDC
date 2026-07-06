@@ -11,6 +11,8 @@ Each dashboard folder should contain:
 - pbip/ or equivalent files
 - data/ if needed
 
+For reusable or reference PBIP assets, place them in the master repository under pbip-examples/.
+
 ## Suggested naming pattern
 
 - dashboard-name
