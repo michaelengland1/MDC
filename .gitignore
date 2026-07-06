@@ -1,0 +1,8 @@
+# Local environment files
+*.pbix
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
