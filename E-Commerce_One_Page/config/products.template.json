@@ -1,0 +1,24 @@
+{
+  "brand_name": "Template",
+  "currency": "USD",
+  "products": [
+    { "id": "P001", "name": "Classic Tee", "category": "Apparel", "subcategory": "T-Shirts", "sku": "CLT-001", "price": 24.99 },
+    { "id": "P002", "name": "Performance Hoodie", "category": "Apparel", "subcategory": "Hoodies", "sku": "PHD-002", "price": 49.99 },
+    { "id": "P003", "name": "Runner Shorts", "category": "Apparel", "subcategory": "Shorts", "sku": "RSH-003", "price": 34.99 },
+    { "id": "P004", "name": "Trail Backpack", "category": "Accessories", "subcategory": "Bags", "sku": "TBP-004", "price": 59.99 },
+    { "id": "P005", "name": "Wireless Earbuds", "category": "Electronics", "subcategory": "Audio", "sku": "WBE-005", "price": 89.99 },
+    { "id": "P006", "name": "Water Bottle", "category": "Accessories", "subcategory": "Gear", "sku": "WTR-006", "price": 18.99 },
+    { "id": "P007", "name": "Yoga Mat", "category": "Fitness", "subcategory": "Equipment", "sku": "YGM-007", "price": 39.99 },
+    { "id": "P008", "name": "Desk Lamp", "category": "Home", "subcategory": "Lighting", "sku": "DSL-008", "price": 29.99 },
+    { "id": "P009", "name": "Ceramic Mug", "category": "Home", "subcategory": "Kitchen", "sku": "CMG-009", "price": 14.99 },
+    { "id": "P010", "name": "Scented Candle", "category": "Home", "subcategory": "Decor", "sku": "SCC-010", "price": 19.99 }
+  ],
+  "colors": {
+    "dataColors": ["#2563EB", "#14B8A6", "#F97316", "#22C55E", "#A855F7", "#64748B", "#F59E0B", "#0F766E"],
+    "good": "#16A34A",
+    "neutral": "#D97706",
+    "bad": "#DC2626",
+    "light": { "background": "#F5F7FA", "foreground": "#111827", "cardBackground": "#FFFFFF" },
+    "dark": { "background": "#0B1220", "foreground": "#E5E7EB", "cardBackground": "#111827" }
+  }
+}

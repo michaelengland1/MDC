@@ -1,0 +1,26 @@
+{
+  "brand_name": "craezie.",
+  "currency": "USD",
+  "products": [
+    { "id": "P001", "name": "Hand Towels", "category": "Core Product Lines", "subcategory": "Bath", "sku": "CRZ-HTW-001", "price": 14.99 },
+    { "id": "P002", "name": "Washcloths", "category": "Core Product Lines", "subcategory": "Bath", "sku": "CRZ-WCL-002", "price": 8.99 },
+    { "id": "P003", "name": "Pool Towels", "category": "Core Product Lines", "subcategory": "Outdoor", "sku": "CRZ-PLT-003", "price": 24.99 },
+    { "id": "P004", "name": "Trash Liners", "category": "Core Product Lines", "subcategory": "Cleaning", "sku": "CRZ-TLN-004", "price": 12.99 },
+    { "id": "P005", "name": "Portable Trash Bags", "category": "Core Product Lines", "subcategory": "Cleaning", "sku": "CRZ-PTB-005", "price": 16.99 },
+    { "id": "P006", "name": "Oven Mitts & Hot Pads", "category": "Core Product Lines", "subcategory": "Kitchen", "sku": "CRZ-OMH-006", "price": 19.99 },
+    { "id": "P007", "name": "Gift Sets", "category": "Core Product Lines", "subcategory": "Gifts", "sku": "CRZ-GST-007", "price": 39.99 },
+    { "id": "P008", "name": "Halloween Collection", "category": "Seasonal / Themed Collections", "subcategory": "Halloween", "sku": "CRZ-HAL-008", "price": 17.99 },
+    { "id": "P009", "name": "Summer Collection", "category": "Seasonal / Themed Collections", "subcategory": "Summer", "sku": "CRZ-SUM-009", "price": 17.99 },
+    { "id": "P010", "name": "Americana Collection", "category": "Seasonal / Themed Collections", "subcategory": "Americana", "sku": "CRZ-AMR-010", "price": 17.99 },
+    { "id": "P011", "name": "Holiday / Christmas Prints", "category": "Seasonal / Themed Collections", "subcategory": "Holiday", "sku": "CRZ-HOL-011", "price": 19.99 },
+    { "id": "P012", "name": "New Arrivals / Monthly Subscription", "category": "Seasonal / Themed Collections", "subcategory": "Subscription", "sku": "CRZ-SUB-012", "price": 29.99 }
+  ],
+  "colors": {
+    "dataColors": ["#1A2A3A", "#3A4F63", "#C9A66B", "#6B8CAE", "#8FA998", "#B5651D", "#E8DCCF", "#4A6D7C"],
+    "good": "#4C7A5D",
+    "neutral": "#C9A66B",
+    "bad": "#B34747",
+    "light": { "background": "#E8DCCF", "foreground": "#1A2A3A", "cardBackground": "#F5F0E8" },
+    "dark": { "background": "#1A2A3A", "foreground": "#E8DCCF", "cardBackground": "#3A4F63" }
+  }
+}

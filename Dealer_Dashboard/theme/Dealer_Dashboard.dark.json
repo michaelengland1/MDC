@@ -1,0 +1,50 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/themes/v1.0.0/schema.json",
+  "name": "Dealer Dashboard Dark",
+  "background": "#0B1220",
+  "foreground": "#E5E7EB",
+  "tableAccent": "#38BDF8",
+  "dataColors": ["#38BDF8", "#2DD4BF", "#FB923C", "#4ADE80", "#C084FC", "#94A3B8", "#FBBF24", "#22D3EE"],
+  "good": "#22C55E",
+  "neutral": "#F59E0B",
+  "bad": "#F87171",
+  "minimum": "#1E3A8A",
+  "maximum": "#0EA5E9",
+  "null": "#64748B",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontFamily": "Aptos Semibold",
+            "color": { "solid": { "color": "#E5E7EB" } },
+            "fontSize": 11
+          }
+        ],
+        "labels": [
+          {
+            "fontFamily": "Aptos",
+            "color": { "solid": { "color": "#CBD5E1" } }
+          }
+        ],
+        "background": [
+          {
+            "color": { "solid": { "color": "#111827" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "title": [
+          {
+            "fontFamily": "Aptos Semibold",
+            "fontSize": 12,
+            "color": { "solid": { "color": "#F8FAFC" } }
+          }
+        ]
+      }
+    }
+  }
+}

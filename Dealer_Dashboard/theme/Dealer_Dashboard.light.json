@@ -1,0 +1,50 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/themes/v1.0.0/schema.json",
+  "name": "Dealer Dashboard Light",
+  "background": "#F5F7FA",
+  "foreground": "#111827",
+  "tableAccent": "#2563EB",
+  "dataColors": ["#2563EB", "#14B8A6", "#F97316", "#22C55E", "#A855F7", "#64748B", "#F59E0B", "#0F766E"],
+  "good": "#16A34A",
+  "neutral": "#D97706",
+  "bad": "#DC2626",
+  "minimum": "#DBEAFE",
+  "maximum": "#1D4ED8",
+  "null": "#94A3B8",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontFamily": "Aptos Semibold",
+            "color": { "solid": { "color": "#111827" } },
+            "fontSize": 11
+          }
+        ],
+        "labels": [
+          {
+            "fontFamily": "Aptos",
+            "color": { "solid": { "color": "#334155" } }
+          }
+        ],
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "title": [
+          {
+            "fontFamily": "Aptos Semibold",
+            "fontSize": 12,
+            "color": { "solid": { "color": "#111827" } }
+          }
+        ]
+      }
+    }
+  }
+}
